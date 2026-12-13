@@ -107,14 +107,14 @@ export default function Home() {
           <article className="join-card">
             <div className="card-icon">✳</div>
             <span className="card-number">01 / AMBASSADOR</span>
-            <h3>Become an Ambassador</h3>
+            <h3>Become an Ambassador/Student </h3>
             <p>
               Help promote AI literacy, spread awareness and
               encourage responsible AI learning in your community.
             </p>
             <a href={AMBASSADOR_FORM} target="_blank" rel="noreferrer"
               className="card-link">
-              APPLY AS AMBASSADOR <span>↗</span>
+              APPLY AS AMBASSADOR/STUDENT <span>↗</span>
             </a>
           </article>
 
